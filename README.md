@@ -22,7 +22,7 @@ cd python-project-49
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+Демонстрация работы brain-even: https://asciinema.org/a/Alqjwi75jPhepcqh
 
 ---
 
