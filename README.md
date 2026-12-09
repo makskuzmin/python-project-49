@@ -23,6 +23,7 @@ cd python-project-49
 ## Использование
 
 Демонстрация работы brain-even: https://asciinema.org/a/Alqjwi75jPhepcqh
+Демонстрация работы brain-calc: https://asciinema.org/a/gVUSEmGDT2DO8nuS
 
 ---
 
