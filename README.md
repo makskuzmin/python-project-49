@@ -26,6 +26,7 @@ cd python-project-49
 Демонстрация работы brain-calc: https://asciinema.org/a/gVUSEmGDT2DO8nuS
 Демонстрация работы brain-gcd: https://asciinema.org/a/5ekokmUM0uuNH7s0
 Демонстрация работы brain-progression: https://asciinema.org/a/QDvbKAdAgruh3hVT
+Демонстрация работы brain-prime: https://asciinema.org/a/p80PSNVq2ZwSWxoe
 
 ---
 
