@@ -6,7 +6,6 @@ from brain_games.cli import welcome_user
 def engine(game):
     print("Welcome to the Brain Games!")
     name = welcome_user()
-    print(f"Hello, {name}!")
     print(game.DESCRIPTION)
 
     for _ in range(game.ROUNDS_COUNT):
